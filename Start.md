@@ -8,14 +8,14 @@ A high end assignment to evaluate web development skills of an FRUX prospect.
 
 ## Todo:
 * Set up boilerplate
-** React
-** Vue
-** Angular
-** Vanilla
+* * React
+* * Vue
+* * Angular
+* * Vanilla
     
 * Traps
-** Markup
-** CSS
+* * Markup
+* * CSS
 ** Script
 ** Meta?
   
