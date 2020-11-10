@@ -13,12 +13,9 @@ A high end assignment to evaluate web development skills of an FRUX prospect.
 **Angular
 **Vanilla
     
-  <li>Traps
-    <ul>
-      <li>Markup</li>
-      <li>CSS</li>
-      <li>Script</li>
-      <li>Meta?</li>
-    </ul>
-  </li>
-</ul>
+*Traps
+**Markup
+**CSS
+**Script
+**Meta?
+  
