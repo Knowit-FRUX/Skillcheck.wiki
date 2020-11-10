@@ -7,15 +7,16 @@ A high end assignment to evaluate web development skills of an FRUX prospect.
 * Engages FRUX members
 
 ## Todo:
-* Set up boilerplate
-* * React
-* * Vue
-* * Angular
-* * Vanilla
-    
-* Traps
-* * Markup
-* * CSS
-** Script
-** Meta?
+
+**Set up boilerplate**
+* React
+* Vue
+* Angular
+* Vanilla
+
+**Traps**
+* Markup
+* CSS
+* Script
+* Meta?
   
